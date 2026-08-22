@@ -51,4 +51,11 @@ This notebook was built to run on Google Colab (Drive-mounted paths, Colab secre
 ## Authors
 
 Team QuizMaster — Politecnico di Milano, NLP course
+
+- CARONZOLO Giorgia 
+- HERRERA Carolina 
+- LECOMTE Anatole 
+- LUPI Isaac 
+
+  
 Supervised by Prof. Mark James Carman
